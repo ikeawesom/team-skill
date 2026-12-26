@@ -1,6 +1,6 @@
 ---
 name: team
-description: Splits one big job into parts, gives each part to its own helper, passes the answers along, then checks that everything matches. Use when the user types /team, or asks to split a big job between helpers.
+description: Splits one big job into parts, gives each part to its own helper, passes the answers along, then checks that everything matches. Use when the user runs team by name (such as /team or $team), or asks to split a big job between helpers.
 ---
 
 # team
